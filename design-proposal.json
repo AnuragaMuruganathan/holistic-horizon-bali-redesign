@@ -1,0 +1,28 @@
+{
+  "site": "holistic-horizon-bali",
+  "industry": "wellness-retreat",
+  "style": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Playfair Display"],
+  "palette": ["#99B29A", "#F0EDE9", "#332F2B"],
+  "hero": "asymmetric seven-fifth split with full-height original venue photography left and an ivory editorial title panel right",
+  "sections": [
+    "split-screen automatic hero",
+    "three-image story composition with compact copy",
+    "retreat hosting horizontal roofline image and service list",
+    "four-room switcher with large photography",
+    "wellness facility index and offset image pair",
+    "nutrition triptych with concise dining principles",
+    "in-house and Bali experience switcher",
+    "five-image editorial gallery",
+    "contact panel with venue image and compact footer"
+  ],
+  "motifs": ["horizontal pavilion roofline echoed by edge-to-edge media divisions"],
+  "components": ["AutoHero", "RoomSwitcher", "FacilityIndex", "ExperienceSwitcher", "GalleryLightbox"],
+  "header": "sticky ivory, original lotus and text brand left, five anchor links and contact action right",
+  "footer": "compact dark umber with logo, internal links, contact and social actions"
+}

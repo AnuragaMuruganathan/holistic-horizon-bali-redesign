@@ -1,0 +1,55 @@
+{
+  "site": "holistic-horizon-bali",
+  "originalUrl": "https://holistichorizonbali.com",
+  "originalDomain": "holistichorizonbali.com",
+  "siteType": "single-page",
+  "industry": "wellness-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Playfair Display",
+    "allowed": ["Playfair Display"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#99B29A", "#332F2B"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 48,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "Consolidated the original public pages into a single-page journey.",
+    "Only original venue, room, food, wellness, and Bali activity imagery is used.",
+    "No slideshow counters, playback controls, decorative labels, pinned sections, or cursor effects."
+  ]
+}

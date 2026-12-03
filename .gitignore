@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.reference/
+qa/
+qa-live/
+audit/
+.vercel/
+assets-original/
+screenshots/
+*.tsbuildinfo
+*.log
+.env*
+next-env.d.ts
+.DS_Store
